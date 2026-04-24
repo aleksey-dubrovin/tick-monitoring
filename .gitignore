@@ -1,0 +1,15 @@
+# Data directories
+influxdb/data/
+chronograf/data/
+kapacitor/data/
+backups/
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
